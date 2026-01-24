@@ -16,7 +16,7 @@ https://crx.moe/j2me/
 <br>
 (Eclipse IDE, NetBeans, JRE, WTK)
 
-Nokia Java Developer's Library online:
+Java Developer's Library online by Nokia:
 <br>
 https://nnproject.cc/docs/jdl/
 
