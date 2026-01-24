@@ -62,7 +62,7 @@ Make new configuration as default.
 
 Go to Java ME>Packaging>Obfuscation, check "Use specified arguments".
 <br>
-Enter following: -dontusemixedcaseclassnames -dontnote -defaultpackage '' -dontoptimize
+Enter following: `-dontusemixedcaseclassnames -dontnote -defaultpackage '' -dontoptimize`
 
 DEVELOPEMENT:
 <br>
