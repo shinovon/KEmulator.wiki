@@ -8,3 +8,5 @@
 
 полезная информация:
 https://github.com/termux/termux-x11/issues/138
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/1b1371fb-8e7f-4590-9435-0b987184588b" />
