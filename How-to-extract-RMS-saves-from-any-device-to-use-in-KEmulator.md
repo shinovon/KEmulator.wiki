@@ -9,3 +9,5 @@ Download latest ExportRMS.jar release from https://github.com/shinovon/ExportRMS
 * Copy resulted files to `rms` in KEmulator dir, preserving structure
 
 You may also transfer saves back to device or to an another device using "Import" option
+
+JSR-75 support is required.
