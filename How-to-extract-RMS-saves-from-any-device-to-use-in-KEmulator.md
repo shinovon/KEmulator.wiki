@@ -1,6 +1,7 @@
 Download latest ExportRMS.jar release from https://github.com/shinovon/ExportRMS/releases
 
-* Edit MANIFEST.MF to match `MIDlet-Name` and `MIDlet-Vendor`
+* Backup original application JAR from which you want to export saves
+* Edit MANIFEST.MF inside ExportRMS.jar to match `MIDlet-Name` and `MIDlet-Vendor`
 * Install and run it
 * Make sure it replaced original application
 * Choose path to save
