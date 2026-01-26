@@ -21,7 +21,6 @@ Java Developer's Library online by Nokia:
 https://nnproject.cc/docs/jdl/
 
 ## Symbian
-<br>
 https://mrrosset.github.io/Symbian-Archive/index.html
 <br>
 https://nnproject.cc/dl/c/
