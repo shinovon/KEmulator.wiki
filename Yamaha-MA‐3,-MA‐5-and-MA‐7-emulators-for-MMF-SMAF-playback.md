@@ -8,7 +8,7 @@ To use MA-5 emulator, place `M5_EmuSmw5.dll` and `M5_EmuHw.dll` in the same dire
 <br>
 Those can be taken from YAMAHA MidRadio player
 
-To use MA-7 emulator, place `M7_EmuSmw5.dll` and `M7_EmuHw.dll` in the same directory as KEmulator.jar
+To use MA-7 emulator, place `M7_EmuSmw7.dll` and `M7_EmuHw.dll` in the same directory as KEmulator.jar
 <br>
 Those can be taken from SoftBank MEXA Emulator
 
